@@ -1,4 +1,3 @@
-# Delta_Motoristid
 Meie motosporti tutvustava veebilehe rühmatöö.
 ## Avaleht
 Avalehel on lühi sissejuhatus, kuidas autosport sai alguse.
