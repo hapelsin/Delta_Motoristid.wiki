@@ -1,4 +1,4 @@
-Meie motosporti tutvustava veebilehe rühmatöö.
+Meie autosporti tutvustava veebilehe rühmatöö.
 ## Avaleht
 Avalehel on lühi sissejuhatus, kuidas autosport sai alguse.
 Lisaks on 1 pilt ja 1 gif.
